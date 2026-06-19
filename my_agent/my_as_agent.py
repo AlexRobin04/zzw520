@@ -1,6 +1,7 @@
 import sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+from my_agentScope_model.my_aSmodel import MyModel
 
 import asyncio
 from agentscope.agent import Agent
@@ -15,7 +16,6 @@ from agentscope.event import (
     ReplyEndEvent,
     TextBlockDeltaEvent,
 )
-from my_agentScope_model.my_aSmodel import MyModel
 
 
 async def create_react_agent(text: str) -> None:
